@@ -1,201 +1,46 @@
-<div align="center">
-  <img src="./header.svg" width="100%"/>
-</div>
+# Youssef Khalfa
 
-<!-- Typing animation -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=2C5364&center=true&vCenter=true&width=680&lines=Building+GPT+models+from+scratch+with+PyTorch.;From+MILP+optimization+to+RAG+platforms+%E2%80%94+end+to+end.;Turning+industrial+data+into+actionable+intelligence.;FinOps+pipelines%2C+agent+orchestration%2C+real-time+analytics.;ML+%7C+LLMs+%7C+Optimization+%7C+Data+Engineering+%7C+FinOps." alt="Typing SVG" />
-  </a>
-</div>
+**Data & AI Engineer** · Paris, France · Available now for a permanent role (CDI)  
+[Email me](mailto:youssef.khalfa1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/youssef-khalfa-a16224227/) · French (C1) · English (B2+)
 
-<br/>
+I build data pipelines and search tools for retail and industrial teams. I use Python and SQL on Google Cloud, with Cloud Run for processing and BigQuery for analytics.
 
----
+At **Retail 4 Brands**, I built a production pipeline that let a partner track competitors’ prices across **216 websites** in one report. During that six-month internship in 2026, I also automated recovery for failed jobs and added checks for unusual prices and schema changes.
 
-## 👤 About Me
+## Selected projects
 
-```python
-profile = {
-    "name"       : "Khalfa Youssef",
-    "education"  : ["École Centrale de Lyon 🇫🇷", "École Centrale Casablanca 🇲🇦"],
-    "focus"      : ["Machine Learning", "LLMs & RAG", "Optimization", "Data Engineering", "Full-Stack & Mobile Dev"],
-    "languages"  : {"French": "C1", "English": "B2+", "German": "A1"},
-    "available"  : "April 2026 — open to PFE internship (ML / Data Science)",
-    "contact"    : "youssef.khalfa@etu.ec-lyon.fr",
-}
-```
+### [PipeMedic](https://github.com/khalfaECL/alpha-pipemedic) · Data reliability
 
-<br/>
+Filling in a missing exchange rate with `1` can make a test pass while distorting revenue. That’s one of [12 failure scenarios](https://github.com/khalfaECL/alpha-pipemedic/blob/main/docs/chaos_matrix.md) I designed for PipeMedic. Its [LangGraph workflow](https://github.com/khalfaECL/alpha-pipemedic/blob/main/src/pipemedic/graph/workflow.py) tests proposed SQL fixes in isolation with dbt and flags ambiguous cases for human review.
 
----
+### [HexaRail](https://github.com/khalfaECL/HEXARAIL-RAG-System) · Search for rail maintenance teams
 
-## 🚀 Featured Projects
+An engineer can attach a photo of a part, ask a question in French and check the answer against the original manual. The [multimodal RAG pipeline](https://github.com/khalfaECL/HEXARAIL-RAG-System/blob/main/backend/services/rag/pipeline.py) uses CLIP and Milvus to find relevant pages and cite them in the response.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>&#x1F510; Secugram — Secure Image Sharing App</h3>
-      <p>Cross-platform secure image vault (React Native + Web). Server-enforced ephemeral display, per-image view quotas, inter-view cooldown, AES-256 encryption + invisible DCT watermarking. Full access control pipeline with cross-device sync via MongoDB Atlas.</p>
-      <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AES--256-2C5364?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Watermarking-203a43?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>&#x1F9E0; Mini-GPT from Scratch</h3>
-      <p>Built and trained a full GPT-style language model (char-level then BPE) using PyTorch. Val loss dropped from <strong>7.79 to 5.07</strong>. Full pipeline: training, checkpointing, beam search, top-k/p sampling, temperature control.</p>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NLP-8A2BE2?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>&#x1F682; HexaRail — AI Platform (ONCF x SIANA)</h3>
-      <p>RAG + OCR + LLM platform that cut document retrieval time by <strong>50%</strong> for ONCF maintenance teams. Stack: Tesseract, CLIP, Milvus vector DB, Llama 3.3.</p>
-      <img src="https://img.shields.io/badge/RAG-0194E2?style=flat-square"/>
-      <img src="https://img.shields.io/badge/LLM-FF6F00?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Tesseract-4285F4?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>&#x1F4E6; SD-VRP — Logistics Optimization</h3>
-      <p>MILP formulation of the Split Delivery VRP + VNS metaheuristic. Solved small instances optimally in <strong>0.6s</strong>, scalable to large instances via PuLP + custom heuristics.</p>
-      <img src="https://img.shields.io/badge/PuLP-150458?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Operations%20Research-203a43?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>&#x1F916; Cobot Failure Prediction</h3>
-      <p>End-to-end predictive maintenance pipeline on multi-sensor time series. Windowing, labeling, grid-search over LSTM / Bi-LSTM / CNN vs. classical models for cobot stop prediction.</p>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Time%20Series-2C5364?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>&#x1F3ED; Smart Warehouse Cyber-Physical System</h3>
-      <p>MATLAB/Simulink warehouse robot with LiDAR navigation + D* Lite path planning. Achieved <strong>-90% collisions</strong> and <strong>+35% reactivity</strong> vs baseline.</p>
-      <img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Simulink-0076A8?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Robotics-2C5364?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>&#x2601;&#xFE0F; CloudCost — FinOps Data Platform</h3>
-      <p>Cloud billing intelligence platform: z-score anomaly detection on spend spikes, CPU/memory waste finder, linear regression forecasting (30/60/90-day horizons), team-level cost allocation. Modular ELT architecture with 50+ tests and CI/CD via GitHub Actions.</p>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FinOps-2C5364?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>&#x1F6D2; E-Commerce Data Platform</h3>
-      <p>Real-time data pipeline ingesting product, user, and cart data into dual-database architecture (PostgreSQL + MongoDB). PySpark transformations, Dagster orchestration, Grafana dashboards with alerting, full observability stack via Loki + Promtail, containerized with Docker Compose.</p>
-      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Dagster-1A1A2E?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+### [CloudCost](https://github.com/khalfaECL/cloudcost-finops) · Cloud cost analysis
 
-<br/>
+CloudCost uses simulated AWS bills to trace spending spikes to individual teams and services. Its [SQL model](https://github.com/khalfaECL/cloudcost-finops/blob/main/dbt_project/models/marts/fct_waste_report.sql) uses CPU data to flag idle or underused instances and estimate monthly savings.
 
----
+### [E-commerce data platform](https://github.com/khalfaECL/ecom-data-platform) · Pipeline orchestration
 
-## 💼 Experience Highlights
+I used [Dagster](https://github.com/khalfaECL/ecom-data-platform/blob/main/dagster_project/assets.py) to orchestrate two data flows, one for products in MongoDB and one for customers and carts in PostgreSQL. [PySpark transformations](https://github.com/khalfaECL/ecom-data-platform/blob/main/src/spark/transformations.py) calculate revenue by category and rank customers by spending.
 
-| Period | Role | Company | Key Impact |
-|--------|------|---------|------------|
-| 05-07/2025 | R&D Consultant — Industrial Methods Engineer | ESITH 🇲🇦 | +16% line efficiency via dynamic balancing; ML pipeline + Power BI dashboards; full-stack (FastAPI + React) |
-| 07-08/2024 | Assistant Production Manager — Quality Control | SUPER CABLES 🇹🇳 | KPI dashboards with Power Query/VBA; ERP traceability (Sage X3); 3D station redesign (CATIA) |
+## Background
 
-<br/>
+I studied optimization and operations research at **École Centrale Casablanca**, then earned my engineering degree in computer science at **École Centrale de Lyon**.
 
----
+- At **ESITH**, I developed [line-balancing algorithms](https://github.com/khalfaECL/FLB-Line-Balancing) that helped raise production line efficiency from **78% to 94%**.
+- At **Super Cables**, I wrote scripts to flag discrepancies between factory records and inventory in Sage X3.
 
-## 🛠️ Tech Stack
+[Request my CV and recommendation letter](mailto:youssef.khalfa1@gmail.com?subject=CV%20and%20recommendation%20letter) in English or French.
 
-**Languages**
+<details>
+<summary>Présentation en français</summary>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+Ingénieur diplômé de l’École Centrale de Lyon, je recherche un **CDI en data engineering à Paris**. Je suis disponible immédiatement.
 
-**ML / DL / AI**
+Chez Retail 4 Brands, j’ai conçu un pipeline qui collecte les prix de 216 sites pour permettre à un partenaire de suivre les tarifs de ses concurrents. Je travaille aujourd’hui sur [PipeMedic](https://github.com/khalfaECL/alpha-pipemedic), un outil qui teste les corrections SQL et signale les anomalies qui nécessitent une décision humaine.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
+[Demander mon CV et ma lettre de recommandation](mailto:youssef.khalfa1@gmail.com?subject=CV%20et%20lettre%20de%20recommandation)
 
-**Data & Analytics**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=for-the-badge)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
-**Web & Infra**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools & Workflow**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Dagster](https://img.shields.io/badge/Dagster-1A1A2E?style=for-the-badge)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-
-<br/>
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=khalfaECL&show_icons=true&theme=default&hide_border=true&title_color=2c5364&icon_color=203a43&text_color=333333&bg_color=f8f9fa&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalfaECL&layout=compact&theme=default&hide_border=true&title_color=2c5364&text_color=333333&bg_color=f8f9fa&langs_count=8"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=khalfaECL&theme=default&hide_border=true&ring=2c5364&fire=203a43&currStreakLabel=2c5364"/>
-</div>
-
-<br/>
-
----
-
-## 🤝 Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/youssefkhalfa-a16224227/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:youssef.khalfa@etu.ec-lyon.fr">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/khalfaECL">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</div>
-
-<br/>
-
+</details>
